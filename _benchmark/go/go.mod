@@ -1,6 +1,6 @@
 module banchmark
 
-go 1.17
+go 1.25.0
 
 require (
 	github.com/88250/lute v1.7.5
@@ -18,7 +18,7 @@ require (
 	gitlab.com/golang-commonmark/linkify v0.0.0-20191026162114-a0c2df6c8f82 // indirect
 	gitlab.com/golang-commonmark/mdurl v0.0.0-20191124015652-932350d1cb84 // indirect
 	gitlab.com/golang-commonmark/puny v0.0.0-20191124015043-9f83538fa04f // indirect
-	golang.org/x/text v0.10.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
 
 replace gopkg.in/russross/blackfriday.v2 v2.0.1 => github.com/russross/blackfriday/v2 v2.0.1
